@@ -85,7 +85,7 @@ else()
 endif()
 
 declare_port(
-  "github:strukturag/libheif@1.23.4"
+  "github:strukturag/libheif@1.23.7"
   heif
   BYPRODUCTS lib/${lib}
   PATCHES
