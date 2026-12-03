@@ -76,7 +76,7 @@ test('rejects an image the decoder cannot read', (t) => {
   // container parser and fails inside the decoder instead.
   const image = corruptBox(heic, 'mdat', { offset: 8, length: 256 })
 
-  t.exception(() => heif.decode(image), /Decoder plugin generated an error/)
+  t.exception(() => heif.decode(image), /NAL unit size is invalid/)
 })
 
 test('rejects an image larger than the pixel limit before decoding', (t) => {
