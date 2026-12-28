@@ -1,7 +1,7 @@
 include_guard(GLOBAL)
 
 declare_port(
-  "git:code.videolan.org/videolan/dav1d#1.5.5"
+  "git:code.videolan.org/videolan/dav1d#1.6.0"
   dav1d
   MESON
   BYPRODUCTS lib/libdav1d.a
